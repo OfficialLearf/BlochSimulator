@@ -2,7 +2,7 @@
 
 
 An interactive single-qubit simulator written in Kotlin with Compose Multiplatform for Desktop. Visualize quantum states on the Bloch sphere, chain gates into circuits, and watch the state vectors rotate in real time.
-
+<img width="975" height="552" alt="image" src="https://github.com/user-attachments/assets/0d16b0b5-a9e7-4099-bd9b-6648cad44192" />
 
 ## Features
 
@@ -40,6 +40,7 @@ Every panel can be collapsed by clicking its title.
 4. Use **Undo** / **Reset** to go back, **Trails** to toggle motion trails.
 
 ## Available gates
+
 
 | Gate | Matrix | Bloch sphere effect |
 |------|--------|---------------------|
